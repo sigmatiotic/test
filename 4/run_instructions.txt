@@ -1,0 +1,19 @@
+LAB 4: TCP Socket Options Server and Client (Windows Terminal)
+
+Requirements:
+- Java JDK installed and on PATH (`java -version`, `javac -version`)
+- Port 5001 free
+
+Steps:
+1. Open two tabs in Windows Terminal inside `DistributedSystems_LAB4`.
+
+2. Compile (Tab 1):
+   javac SocketOptionsServer.java SocketOptionsClient.java
+
+3. Start Server (Tab 1):
+   java SocketOptionsServer
+
+4. Run Client (Tab 2):
+   java SocketOptionsClient
+
+5. Both programs exit automatically after exchanging one message.

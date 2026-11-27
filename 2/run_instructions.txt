@@ -1,0 +1,23 @@
+LAB 2: Multithreaded Swing GUI Chat Application (Windows Terminal)
+
+Requirements:
+- Java JDK installed and on PATH (`java -version`, `javac -version`)
+- Port 5001 free
+- Windows desktop session for the GUI
+
+Steps:
+1. Open three tabs in Windows Terminal inside `DistributedSystems_LAB2` (one server + two clients to chat between windows).
+
+2. Compile (Tab 1):
+   javac Server.java Client.java
+
+3. Start Server (Tab 1):
+   java Server
+
+4. Start Client 1 (Tab 2):
+   java Client
+
+5. Start Client 2 (Tab 3):
+   java Client
+
+6. Close the GUI windows to exit clients, and press `Ctrl + C` in Tab 1 to stop the server.

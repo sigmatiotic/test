@@ -1,0 +1,15 @@
+LAB 5: Thread Synchronization Counter (Windows Terminal)
+
+Requirements:
+- Java JDK installed and on PATH (`java -version`, `javac -version`)
+
+Steps:
+1. Open Windows Terminal inside `DistributedSystems_LAB5`.
+
+2. Compile:
+   javac p5.java
+
+3. Run:
+   java p5
+
+Expected output: Counter = 2000.
