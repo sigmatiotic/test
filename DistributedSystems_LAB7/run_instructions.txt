@@ -1,0 +1,19 @@
+LAB 7: Java RMI Server and Client (Windows Terminal)
+
+Requirements:
+- Java JDK installed and on PATH (`java -version`, `javac -version`)
+- Port 1099 free (do not start `rmiregistry` separately; `Server.java` creates it)
+
+Steps:
+1. Open two tabs in Windows Terminal inside `DistributedSystems_LAB7`.
+
+2. Compile (Tab 1):
+   javac *.java
+
+3. Start RMI Server (Tab 1):
+   java Server
+
+4. Run RMI Client (Tab 2):
+   java Client
+
+5. Client prints `Hello from Remote System!`. Press `Ctrl + C` in Tab 1 to stop the server.

@@ -1,0 +1,19 @@
+LAB 1: Multithreaded TCP Echo Server and Client (Windows Terminal)
+
+Requirements:
+- Java JDK installed and on PATH (`java -version`, `javac -version`)
+- Port 1234 free
+
+Steps:
+1. Open two tabs in Windows Terminal inside `DistributedSystems_LAB1`.
+
+2. Compile (Tab 1):
+   javac EchoServer.java EchoClient.java
+
+3. Start Server (Tab 1):
+   java EchoServer
+
+4. Start Client (Tab 2):
+   java EchoClient
+
+5. Type messages in Tab 2, type `exit` to close the client, and press `Ctrl + C` in Tab 1 to stop the server.

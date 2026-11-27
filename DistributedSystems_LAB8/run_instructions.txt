@@ -1,0 +1,30 @@
+LAB 8: Java CORBA Hello World (Windows Terminal)
+
+Requirements:
+- JDK 8 (1.8) is required (`idlj`, `orbd`, `tnameserv`, and `org.omg.CORBA` were removed in JDK 11+).
+- Check `java -version` and `idlj -version` in each tab. If a newer JDK is active, switch for the session:
+  CMD:
+    set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_xxx
+    set PATH=%JAVA_HOME%\bin;%PATH%
+  PowerShell:
+    $env:JAVA_HOME = "C:\Program Files\Java\jdk1.8.0_xxx"
+    $env:Path = "$env:JAVA_HOME\bin;$env:Path"
+
+Steps:
+1. Open three tabs in Windows Terminal inside `DistributedSystems_LAB8` (all using JDK 8).
+
+2. Generate CORBA stubs and compile (Tab 1):
+   idlj -fall Hello.idl
+   javac *.java HelloApp\*.java
+
+3. Start CORBA Naming Service (Tab 1):
+   tnameserv -ORBInitialPort 1050
+   (Or use: `orbd -ORBInitialPort 1050 -ORBInitialHost localhost`)
+
+4. Start CORBA Server (Tab 2):
+   java HelloServer -ORBInitialPort 1050 -ORBInitialHost localhost
+
+5. Run CORBA Client (Tab 3):
+   java HelloClient -ORBInitialPort 1050 -ORBInitialHost localhost
+
+6. Client prints `Hello from CORBA Server!`. Press `Ctrl + C` in Tab 2 and Tab 1 to stop.

@@ -1,0 +1,19 @@
+LAB 3: Multithreaded TCP DayTime Server and Client (Windows Terminal)
+
+Requirements:
+- Java JDK installed and on PATH (`java -version`, `javac -version`)
+- Port 5001 free
+
+Steps:
+1. Open two tabs in Windows Terminal inside `DistributedSystems_LAB3`.
+
+2. Compile (Tab 1):
+   javac DayTimeServer.java DayTimeClient.java
+
+3. Start Server (Tab 1):
+   java DayTimeServer
+
+4. Run Client (Tab 2):
+   java DayTimeClient
+
+5. The client prints the server date/time and exits. Press `Ctrl + C` in Tab 1 to stop the server.

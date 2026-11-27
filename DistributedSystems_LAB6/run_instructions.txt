@@ -1,0 +1,15 @@
+LAB 6: Distributed Mutual Exclusion Simulation (Windows Terminal)
+
+Requirements:
+- Java JDK installed and on PATH (`java -version`, `javac -version`)
+
+Steps:
+1. Open Windows Terminal inside `DistributedSystems_LAB6`.
+
+2. Compile:
+   javac p6.java
+
+3. Run:
+   java p6
+
+Expected output: Process 1 and Process 2 enter and exit the critical section sequentially (~2 seconds).
